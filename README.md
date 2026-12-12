@@ -23,7 +23,7 @@ Each claim passes through a 4-agent sequential pipeline in `agent.py`:
 
 ### 1. Clone & install dependencies
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/multi-agent-ai-warranty-fraud-detector.git
+git clone https://github.com/Iyedchebbi/multi-agent-ai-warranty-fraud-detector.git
 cd multi-agent-ai-warranty-fraud-detector
 uv sync
 ```
