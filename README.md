@@ -2,6 +2,8 @@
 
 An AI-powered warranty claim review and fraud detection app built with **LangGraph**, **OpenRouter**, and **Streamlit**. It evaluates warranty claims against a company policy PDF and recommends whether to approve, reject, or escalate each claim for human-in-the-loop (HITL) review.
 
+**Live Demo (Render):** [https://multi-agent-ai-warranty-fraud-detector.onrender.com/](https://multi-agent-ai-warranty-fraud-detector.onrender.com/)
+
 ## How It Works
 
 Each claim passes through a 4-agent sequential pipeline in `agent.py`:
@@ -47,3 +49,9 @@ uv run streamlit run app.py
 docker build -t warranty-fraud-detector .
 docker run -p 8501:8501 --env-file .env warranty-fraud-detector
 ```
+
+### Deploy on Render
+This project is deployed on **Render** using the included `Dockerfile`:
+- **Runtime:** Docker
+- **Environment Variables:** `OPENROUTER_API_KEY` and `PORT=8501`
+- **Live URL:** [https://multi-agent-ai-warranty-fraud-detector.onrender.com/](https://multi-agent-ai-warranty-fraud-detector.onrender.com/)
