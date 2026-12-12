@@ -1,0 +1,29 @@
+[project]
+name = "multi-agent-ai-warranty-fraud-detector"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Iyed CHEBBI", email = "chebbiiyad@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fpdf>=1.7.2",
+    "ipython>=9.19.1",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-openrouter>=0.3.0",
+    "langgraph>=1.2.25",
+    "pandas>=3.1.2",
+    "pypdf>=7.2.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+multi-agent-ai-warranty-fraud-detector = "multi_agent_ai_warranty_fraud_detector:main"
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
