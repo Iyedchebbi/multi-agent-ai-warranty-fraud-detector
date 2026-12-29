@@ -23,5 +23,5 @@ COPY . .
 # 8. Expose Streamlit port
 EXPOSE 8501
 
-# 9. Start Streamlit
-CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+# 9. Start Streamlit (respect Render's PORT env var, defaulting to 8501)
+CMD ["sh", "-c", "streamlit run app.py --server.port=${PORT:-8501} --server.address=0.0.0.0 --server.headless=true"]

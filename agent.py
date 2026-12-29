@@ -1,4 +1,3 @@
-import plistlib
 from typing_extensions import Optional, Callable
 from langchain_community.document_loaders import PyPDFLoader
 import pandas as pd
@@ -7,13 +6,13 @@ from langgraph.graph import StateGraph, END, START
 from langchain_openrouter import ChatOpenRouter
 from dotenv import load_dotenv
 from pathlib import Path
-#from IPython.display import display, Markdown
 
 load_dotenv()
 
-# Load warranty claims CSV & Warranty Policy Data
-claims_df = pd.read_csv(Path("data") / "warranty_claims.csv")
-loader = PyPDFLoader(Path("data") / "AutoDrive_Warranty_Policy_2025.pdf")
+# Load Warranty Policy Data
+BASE_DIR = Path(__file__).resolve().parent
+POLICY_PDF_PATH = BASE_DIR / "data" / "AutoDrive_Warranty_Policy_2025.pdf"
+loader = PyPDFLoader(POLICY_PDF_PATH)
 policy_docs = loader.load()
 policy_text = " ".join([doc.page_content for doc in policy_docs])
 
